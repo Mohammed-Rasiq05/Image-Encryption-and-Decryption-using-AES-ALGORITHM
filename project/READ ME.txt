@@ -1,0 +1,31 @@
+#######This project implements a secure image encryption and decryption system using the AES algorithm in Python. AES ensures high security and efficiency for protecting sensitive image data. The application encrypts images into an unreadable format, decryptable only with a key, utilizing Pillow for image processing and pycryptodome for encryption. A user-friendly GUI, built with Tkinter, simplifies interaction. The final product is a standalone executable, addressing the need for secure image transmission while demonstrating cryptographic principles in Python#########
+
+
+
+
+
+## Built-in Libraries (No Installation Required) ##
+These modules are part of Python's standard library:
+1.tkinter: Used to build the graphical user interface (GUI) windows, buttons, and pop-ups.
+2.hashlib: Used for secure hashing (e.g., turning a text password into a secure cryptographic key).
+3.os: Used to interact with your Windows operating system (like checking file paths or file sizes).
+4.random: Used to generate pseudo-random numbers or selections.
+5.struct: Used to pack and unpack binary data (often used to read or write specific file formats).
+
+
+
+## External Libraries (Installation Required) ##
+You must install these libraries manually via your terminal or command prompt for the code to run:
+1.opencv-python (imported as cv2): Used for advanced image and video processing.
+2.pycryptodome (imported as Crypto): Used for the high-level AES encryption and decryption functions.
+3.pillow (imported as PIL): Used to open, manipulate, and display images inside your Tkinter GUI.
+
+
+## And finally you need to convert the code into a .exe to make more user friendly ##
+
+To convert a Python code (.py file) into a standalone Windows executable (.exe), the most reliable and widely used tool is PyInstaller. This allows users to run your application without needing to install Python or any dependencies on their system. 
+
+
+
+
+
